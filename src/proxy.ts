@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { decrypt } from "@/lib/auth";
+import { decrypt } from "@/lib/session";
 
 export default async function proxy(req: NextRequest) {
   const path = req.nextUrl.pathname;
