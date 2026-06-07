@@ -1,0 +1,3 @@
+module.exports=[95923,a=>{"use strict";var b=a.i(87924),c=a.i(72131);a.s(["DeleteResourceButton",0,function({resourceId:a}){let[d,e]=(0,c.useState)(!1);async function f(){confirm("确定删除这个资源吗？")&&(e(!0),(await fetch(`/api/resources/${a}`,{method:"DELETE"})).ok?window.location.reload():alert("删除失败"),e(!1))}return(0,b.jsx)("button",{onClick:f,disabled:d,className:"text-red-500 hover:underline text-sm cursor-pointer",children:d?"删除中...":"删除"})}])}];
+
+//# sourceMappingURL=src_app_admin_resources_DeleteResourceButton_tsx_217y5lo._.js.map

@@ -1,7 +1,7 @@
 "use server";
 
 import { prisma } from "@/lib/prisma";
-import { createSession, deleteSession } from "@/lib/auth";
+import { createSession, deleteSession } from "@/lib/session";
 import { redirect } from "next/navigation";
 import bcrypt from "bcryptjs";
 
@@ -71,7 +71,7 @@ export async function logout() {
 }
 
 export async function postComment(articleId: string, content: string) {
-  const { getSession } = await import("@/lib/auth");
+  const { getSession } = await import("@/lib/session");
   const session = await getSession();
   if (!session) {
     return { error: "请先登录后再评论" };
@@ -93,7 +93,7 @@ export async function postComment(articleId: string, content: string) {
 }
 
 export async function deleteComment(commentId: string) {
-  const { getSession } = await import("@/lib/auth");
+  const { getSession } = await import("@/lib/session");
   const session = await getSession();
   if (!session || session.role !== "ADMIN") {
     return { error: "没有权限" };

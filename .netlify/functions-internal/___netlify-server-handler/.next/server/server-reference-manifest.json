@@ -1,0 +1,174 @@
+{
+  "node": {
+    "0049aa077c3a76aa0f3e02ec8888aa41e1ff7e6f25": {
+      "workers": {
+        "app/_not-found/page": {
+          "moduleId": 9452,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/admin/articles/[id]/edit/page": {
+          "moduleId": 76394,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/admin/articles/new/page": {
+          "moduleId": 97001,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/admin/articles/page": {
+          "moduleId": 95758,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/admin/page": {
+          "moduleId": 14703,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/admin/resources/new/page": {
+          "moduleId": 64725,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/admin/resources/page": {
+          "moduleId": 14364,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/articles/[slug]/page": {
+          "moduleId": 71844,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/articles/page": {
+          "moduleId": 72253,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/auth/login/page": {
+          "moduleId": 66554,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/auth/register/page": {
+          "moduleId": 58276,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/page": {
+          "moduleId": 27404,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        },
+        "app/resources/page": {
+          "moduleId": 31140,
+          "async": false,
+          "exportedName": "logout",
+          "filename": "src/actions/auth.ts"
+        }
+      },
+      "filename": "src/actions/auth.ts",
+      "exportedName": "logout"
+    },
+    "60dd8da74361c352133065a45cb120ff05bda90c9b": {
+      "workers": {
+        "app/admin/articles/[id]/edit/page": {
+          "moduleId": 76394,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "src/app/admin/articles/[id]/edit/page.tsx"
+        }
+      },
+      "filename": "src/app/admin/articles/[id]/edit/page.tsx",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "4063d8290b99078e1e5bc1371a575bc506628b12c9": {
+      "workers": {
+        "app/admin/articles/new/page": {
+          "moduleId": 97001,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "src/app/admin/articles/new/page.tsx"
+        }
+      },
+      "filename": "src/app/admin/articles/new/page.tsx",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "40e1ba546d6cb8d59b3f1746ea24e202238c88c100": {
+      "workers": {
+        "app/admin/resources/new/page": {
+          "moduleId": 64725,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "src/app/admin/resources/new/page.tsx"
+        }
+      },
+      "filename": "src/app/admin/resources/new/page.tsx",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "60d6fb16c01d415960cb59a1fd966729230c6a812d": {
+      "workers": {
+        "app/articles/[slug]/page": {
+          "moduleId": 71844,
+          "async": false,
+          "exportedName": "postComment",
+          "filename": "src/actions/auth.ts"
+        }
+      },
+      "filename": "src/actions/auth.ts",
+      "exportedName": "postComment"
+    },
+    "40a40854b3c5c57d565ff5c0becdfebe16135cabfc": {
+      "workers": {
+        "app/articles/[slug]/page": {
+          "moduleId": 71844,
+          "async": false,
+          "exportedName": "deleteComment",
+          "filename": "src/actions/auth.ts"
+        }
+      },
+      "filename": "src/actions/auth.ts",
+      "exportedName": "deleteComment"
+    },
+    "6078ae81d2aaf77280415f5f3c5081706f886c3713": {
+      "workers": {
+        "app/auth/login/page": {
+          "moduleId": 66554,
+          "async": false,
+          "exportedName": "login",
+          "filename": "src/actions/auth.ts"
+        }
+      },
+      "filename": "src/actions/auth.ts",
+      "exportedName": "login"
+    },
+    "604fa89e2da91e945011bf0ef191ab2377bd5c8163": {
+      "workers": {
+        "app/auth/register/page": {
+          "moduleId": 58276,
+          "async": false,
+          "exportedName": "signup",
+          "filename": "src/actions/auth.ts"
+        }
+      },
+      "filename": "src/actions/auth.ts",
+      "exportedName": "signup"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "azZYX2ZdGUZ4Qdg888HA/D4Ldxpv5ChkZ5RhLr0wvIs="
+}
