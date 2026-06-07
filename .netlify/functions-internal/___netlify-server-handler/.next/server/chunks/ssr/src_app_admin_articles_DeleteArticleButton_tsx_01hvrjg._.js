@@ -1,3 +1,0 @@
-module.exports=[69447,a=>{"use strict";var b=a.i(87924),c=a.i(72131);a.s(["DeleteArticleButton",0,function({articleId:a}){let[d,e]=(0,c.useState)(!1);async function f(){confirm("确定删除这篇文章吗？")&&(e(!0),(await fetch(`/api/articles/${a}`,{method:"DELETE"})).ok?window.location.reload():alert("删除失败"),e(!1))}return(0,b.jsx)("button",{onClick:f,disabled:d,className:"text-red-500 hover:underline text-sm cursor-pointer",children:d?"删除中...":"删除"})}])}];
-
-//# sourceMappingURL=src_app_admin_articles_DeleteArticleButton_tsx_01hvrjg._.js.map
