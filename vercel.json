@@ -1,0 +1,13 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "prisma generate && prisma db push && next build",
+  "installCommand": "npm install",
+  "outputDirectory": ".next",
+  "devCommand": "next dev",
+  "git": {
+    "deploymentEnabled": {
+      "main": true,
+      "master": true
+    }
+  }
+}
